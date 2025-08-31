@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: BuffVibe
+## Notes: BuffVibe egy WoW 3.3.5a kompatibilis addon, amely **folyamatosan** jeleníti meg a fontos buffokat és debuffokat játék közben. A `/bv` parancs beállítási lehetőségeket nyit meg.
+## Author: BuffVibe Team
+## Version: 1.0
+## SavedVariables: BuffVibeDB
+
+BuffVibe_Config.lua
+BuffVibe_Utils.lua
+BuffVibe_Display.lua
+BuffVibe_Updates.lua
+BuffVibe.lua
